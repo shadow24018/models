@@ -1,0 +1,4317 @@
+{
+  "schema_version": "1.0.0",
+  "library": {
+    "name": "Universal Video Asset Library",
+    "repository": "https://github.com/shadow24018/models",
+    "cdn_provider": "jsDelivr",
+    "cdn_base_url": "https://cdn.jsdelivr.net/gh/shadow24018/models@main/",
+    "manifest_filename": "ASSET-LIBRARY.json",
+    "repository_layout": "Copy the contents of the extracted model-main/ folder into the repository root. Do not include an extra model-main/ directory.",
+    "source_archive": "model-main.zip",
+    "source_license_status": "Not established by the supplied archive. Verify original asset licenses before public or commercial distribution.",
+    "audit": {
+      "glb_files_inspected": 102,
+      "animation_clips_read_from_glb": 659,
+      "rigged_models": 28,
+      "method": "Read each GLB v2 JSON chunk directly. File paths and animation names come from actual archive contents."
+    }
+  },
+  "assets": [
+    {
+      "id": "city_atm",
+      "name": "Atm",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/ATM.glb",
+      "file_size_bytes": 56052,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 6,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_adventurer",
+      "name": "Adventurer",
+      "category": "characters",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Adventurer.glb",
+      "file_size_bytes": 1944116,
+      "mesh_count": 5,
+      "node_count": 86,
+      "skin_count": 5,
+      "material_count": 11,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "CharacterArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Gun_Shoot",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "CharacterArmature|HitRecieve",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|HitRecieve_2",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|Idle",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Pointing",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Shoot",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Neutral",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Sword",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Interact",
+          "duration_seconds": 1.25
+        },
+        {
+          "name": "CharacterArmature|Kick_Left",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Kick_Right",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Punch_Left",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Punch_Right",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Roll",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Run",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Back",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Run_Left",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Right",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Shoot",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Sword_Slash",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Walk",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Wave",
+          "duration_seconds": 1.6667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_air_conditioner",
+      "name": "Air Conditioner",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Air conditioner.glb",
+      "file_size_bytes": 29928,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_animated_woman_niitlv9nxs",
+      "name": "Animated Woman Niitlv9Nxs",
+      "category": "characters",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Animated Woman-nIItLV9nxS.glb",
+      "file_size_bytes": 1491780,
+      "mesh_count": 4,
+      "node_count": 85,
+      "skin_count": 4,
+      "material_count": 5,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "CharacterArmature|Death",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Gun_Shoot",
+          "duration_seconds": 0.75
+        },
+        {
+          "name": "CharacterArmature|HitRecieve",
+          "duration_seconds": 0.7083
+        },
+        {
+          "name": "CharacterArmature|HitRecieve_2",
+          "duration_seconds": 0.7083
+        },
+        {
+          "name": "CharacterArmature|Idle",
+          "duration_seconds": 2.0833
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun",
+          "duration_seconds": 2.0833
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Pointing",
+          "duration_seconds": 2.0833
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Shoot",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Idle_Neutral",
+          "duration_seconds": 2.0833
+        },
+        {
+          "name": "CharacterArmature|Idle_Sword",
+          "duration_seconds": 2.0833
+        },
+        {
+          "name": "CharacterArmature|Interact",
+          "duration_seconds": 1.5833
+        },
+        {
+          "name": "CharacterArmature|Kick_Left",
+          "duration_seconds": 1.1667
+        },
+        {
+          "name": "CharacterArmature|Kick_Right",
+          "duration_seconds": 1.1667
+        },
+        {
+          "name": "CharacterArmature|Punch_Left",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Punch_Right",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Roll",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Run",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Run_Back",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Run_Left",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Run_Right",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Run_Shoot",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Sword_Slash",
+          "duration_seconds": 1.2917
+        },
+        {
+          "name": "CharacterArmature|Walk",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Wave",
+          "duration_seconds": 2.0833
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_animated_woman_qj2gstubhl",
+      "name": "Animated Woman Qj2Gstubhl",
+      "category": "characters",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Animated Woman-qJ2gsTUBHL.glb",
+      "file_size_bytes": 1530616,
+      "mesh_count": 4,
+      "node_count": 85,
+      "skin_count": 4,
+      "material_count": 7,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "CharacterArmature|Death",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Gun_Shoot",
+          "duration_seconds": 0.75
+        },
+        {
+          "name": "CharacterArmature|HitRecieve",
+          "duration_seconds": 0.7083
+        },
+        {
+          "name": "CharacterArmature|HitRecieve_2",
+          "duration_seconds": 0.7083
+        },
+        {
+          "name": "CharacterArmature|Idle",
+          "duration_seconds": 2.0833
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun",
+          "duration_seconds": 2.0833
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Pointing",
+          "duration_seconds": 2.0833
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Shoot",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Idle_Neutral",
+          "duration_seconds": 2.0833
+        },
+        {
+          "name": "CharacterArmature|Idle_Sword",
+          "duration_seconds": 2.0833
+        },
+        {
+          "name": "CharacterArmature|Interact",
+          "duration_seconds": 1.5833
+        },
+        {
+          "name": "CharacterArmature|Kick_Left",
+          "duration_seconds": 1.1667
+        },
+        {
+          "name": "CharacterArmature|Kick_Right",
+          "duration_seconds": 1.1667
+        },
+        {
+          "name": "CharacterArmature|Punch_Left",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Punch_Right",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Roll",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Run",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Run_Back",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Run_Left",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Run_Right",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Run_Shoot",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Sword_Slash",
+          "duration_seconds": 1.2917
+        },
+        {
+          "name": "CharacterArmature|Walk",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Wave",
+          "duration_seconds": 2.0833
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_animated_woman",
+      "name": "Animated Woman",
+      "category": "characters",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Animated Woman.glb",
+      "file_size_bytes": 1379768,
+      "mesh_count": 1,
+      "node_count": 51,
+      "skin_count": 1,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Armature|Death",
+          "duration_seconds": 2.5833
+        },
+        {
+          "name": "Armature|Idle",
+          "duration_seconds": 8.3333
+        },
+        {
+          "name": "Armature|Jump",
+          "duration_seconds": 2.5833
+        },
+        {
+          "name": "Armature|Jump2",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "Armature|PickUp",
+          "duration_seconds": 5.9583
+        },
+        {
+          "name": "Armature|Punch",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "Armature|Running",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Armature|SitIdle",
+          "duration_seconds": 6.375
+        },
+        {
+          "name": "Armature|Sitting",
+          "duration_seconds": 4.4167
+        },
+        {
+          "name": "Armature|Walking",
+          "duration_seconds": 1.1667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_bench",
+      "name": "Bench",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Bench.glb",
+      "file_size_bytes": 12140,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 2,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_bicycle",
+      "name": "Bicycle",
+      "category": "vehicles",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Bicycle.glb",
+      "file_size_bytes": 2394132,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_big_building",
+      "name": "Big Building",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Big Building.glb",
+      "file_size_bytes": 353968,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 6,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_billboard",
+      "name": "Billboard",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Billboard.glb",
+      "file_size_bytes": 66696,
+      "mesh_count": 2,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_box",
+      "name": "Box",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Box.glb",
+      "file_size_bytes": 24228,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_brown_building",
+      "name": "Brown Building",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Brown Building.glb",
+      "file_size_bytes": 63100,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 5,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_building_green",
+      "name": "Building Green",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Building Green.glb",
+      "file_size_bytes": 130308,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 7,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_building_red_corner",
+      "name": "Building Red Corner",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Building Red Corner.glb",
+      "file_size_bytes": 145076,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 7,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_building_red",
+      "name": "Building Red",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Building Red.glb",
+      "file_size_bytes": 150868,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 7,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_bus_stop",
+      "name": "Bus Stop",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Bus Stop.glb",
+      "file_size_bytes": 34220,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 2,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_bus_stop_sign",
+      "name": "Bus Stop Sign",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Bus stop sign.glb",
+      "file_size_bytes": 99648,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 5,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_bus",
+      "name": "Bus",
+      "category": "vehicles",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Bus.glb",
+      "file_size_bytes": 46072,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_car_unqqkultru",
+      "name": "Car Unqqkultru",
+      "category": "vehicles",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Car-unqqkULtRU.glb",
+      "file_size_bytes": 174320,
+      "mesh_count": 4,
+      "node_count": 4,
+      "skin_count": 0,
+      "material_count": 7,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_car",
+      "name": "Car",
+      "category": "vehicles",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Car.glb",
+      "file_size_bytes": 164752,
+      "mesh_count": 4,
+      "node_count": 4,
+      "skin_count": 0,
+      "material_count": 6,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_cone",
+      "name": "Cone",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Cone.glb",
+      "file_size_bytes": 21244,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 4,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_debris_papers",
+      "name": "Debris Papers",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Debris Papers.glb",
+      "file_size_bytes": 2616,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_dumpster",
+      "name": "Dumpster",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Dumpster.glb",
+      "file_size_bytes": 19784,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 3,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_fence_end",
+      "name": "Fence End",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Fence End.glb",
+      "file_size_bytes": 40836,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 4,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_fence_piece",
+      "name": "Fence Piece",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Fence Piece.glb",
+      "file_size_bytes": 30096,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 4,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_fence",
+      "name": "Fence",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Fence.glb",
+      "file_size_bytes": 52836,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_fire_exit",
+      "name": "Fire Exit",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Fire Exit.glb",
+      "file_size_bytes": 78404,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_fire_hydrant",
+      "name": "Fire Hydrant",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Fire hydrant.glb",
+      "file_size_bytes": 13080,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_floor_hole",
+      "name": "Floor Hole",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Floor Hole.glb",
+      "file_size_bytes": 5128,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 2,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_flower_pot_kgt363wkkd",
+      "name": "Flower Pot Kgt363Wkkd",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Flower Pot-Kgt363WkKd.glb",
+      "file_size_bytes": 56460,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 3,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_flower_pot",
+      "name": "Flower Pot",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Flower Pot.glb",
+      "file_size_bytes": 23260,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 5,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_gb_blank",
+      "name": "Gb Blank",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Gb Blank.glb",
+      "file_size_bytes": 117336,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 6,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_greenhouse",
+      "name": "Greenhouse",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Greenhouse.glb",
+      "file_size_bytes": 31800,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 2,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_mailbox",
+      "name": "Mailbox",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Mailbox.glb",
+      "file_size_bytes": 24008,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 3,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_man",
+      "name": "Man",
+      "category": "characters",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Man.glb",
+      "file_size_bytes": 493196,
+      "mesh_count": 1,
+      "node_count": 45,
+      "skin_count": 1,
+      "material_count": 6,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "HumanArmature|Man_Clapping",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "HumanArmature|Man_Death",
+          "duration_seconds": 2.0833
+        },
+        {
+          "name": "HumanArmature|Man_Idle",
+          "duration_seconds": 4.1667
+        },
+        {
+          "name": "HumanArmature|Man_Jump",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "HumanArmature|Man_Punch",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "HumanArmature|Man_Run",
+          "duration_seconds": 0.875
+        },
+        {
+          "name": "HumanArmature|Man_RunningJump",
+          "duration_seconds": 1.25
+        },
+        {
+          "name": "HumanArmature|Man_Sitting",
+          "duration_seconds": 8.3333
+        },
+        {
+          "name": "HumanArmature|Man_Standing",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "HumanArmature|Man_SwordSlash",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "HumanArmature|Man_Walk",
+          "duration_seconds": 1.0417
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_manhole_cover",
+      "name": "Manhole Cover",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Manhole Cover.glb",
+      "file_size_bytes": 13084,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 2,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_motorcycle",
+      "name": "Motorcycle",
+      "category": "vehicles",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Motorcycle.glb",
+      "file_size_bytes": 109608,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_pickup_truck",
+      "name": "Pickup Truck",
+      "category": "vehicles",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Pickup Truck.glb",
+      "file_size_bytes": 273012,
+      "mesh_count": 4,
+      "node_count": 5,
+      "skin_count": 0,
+      "material_count": 3,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_pizza_corner",
+      "name": "Pizza Corner",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Pizza Corner.glb",
+      "file_size_bytes": 169160,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 9,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_planter_and_bushes",
+      "name": "Planter & Bushes",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Planter & Bushes.glb",
+      "file_size_bytes": 53232,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 3,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_police_car",
+      "name": "Police Car",
+      "category": "vehicles",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Police Car.glb",
+      "file_size_bytes": 180512,
+      "mesh_count": 4,
+      "node_count": 4,
+      "skin_count": 0,
+      "material_count": 8,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_power_box",
+      "name": "Power Box",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Power Box.glb",
+      "file_size_bytes": 18252,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 4,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_rb_blank",
+      "name": "Rb Blank",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/RB Blank.glb",
+      "file_size_bytes": 117328,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 6,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_road_bits",
+      "name": "Road Bits",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Road Bits.glb",
+      "file_size_bytes": 68128,
+      "mesh_count": 6,
+      "node_count": 7,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_rock_band_poster",
+      "name": "Rock Band Poster",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Rock band poster.glb",
+      "file_size_bytes": 12676,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 9,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_roof_exit",
+      "name": "Roof Exit",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Roof Exit.glb",
+      "file_size_bytes": 19556,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 5,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_suv",
+      "name": "Suv",
+      "category": "vehicles",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/SUV.glb",
+      "file_size_bytes": 181608,
+      "mesh_count": 4,
+      "node_count": 4,
+      "skin_count": 0,
+      "material_count": 6,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_sports_car_gzj704dxdr",
+      "name": "Sports Car Gzj704Dxdr",
+      "category": "vehicles",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Sports Car-Gzj704DXdr.glb",
+      "file_size_bytes": 252528,
+      "mesh_count": 4,
+      "node_count": 5,
+      "skin_count": 0,
+      "material_count": 3,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_sports_car",
+      "name": "Sports Car",
+      "category": "vehicles",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Sports Car.glb",
+      "file_size_bytes": 175100,
+      "mesh_count": 4,
+      "node_count": 4,
+      "skin_count": 0,
+      "material_count": 6,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_stop_sign",
+      "name": "Stop Sign",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Stop sign.glb",
+      "file_size_bytes": 7888,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_traffic_light",
+      "name": "Traffic Light",
+      "category": "urban-environment",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Traffic Light.glb",
+      "file_size_bytes": 63648,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_trash_can",
+      "name": "Trash Can",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Trash Can.glb",
+      "file_size_bytes": 11816,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_tree",
+      "name": "Tree",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Tree.glb",
+      "file_size_bytes": 5396,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_van",
+      "name": "Van",
+      "category": "vehicles",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Van.glb",
+      "file_size_bytes": 44152,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_washing_line",
+      "name": "Washing Line",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Washing Line.glb",
+      "file_size_bytes": 39396,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 2,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_yellow_post_it",
+      "name": "Yellow Post It",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/Yellow Post-it.glb",
+      "file_size_bytes": 2336,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "city_trah_bag_grey",
+      "name": "Trah Bag Grey",
+      "category": "urban-props",
+      "format": "glb",
+      "path": "City Pack.undefined-glb/trah bag grey.glb",
+      "file_size_bytes": 20368,
+      "mesh_count": 1,
+      "node_count": 1,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 0,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "adventurer",
+      "name": "Adventurer",
+      "category": "characters",
+      "format": "glb",
+      "path": "adventurer.glb",
+      "file_size_bytes": 1944116,
+      "mesh_count": 5,
+      "node_count": 86,
+      "skin_count": 5,
+      "material_count": 11,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "CharacterArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Gun_Shoot",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "CharacterArmature|HitRecieve",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|HitRecieve_2",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|Idle",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Pointing",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Shoot",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Neutral",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Sword",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Interact",
+          "duration_seconds": 1.25
+        },
+        {
+          "name": "CharacterArmature|Kick_Left",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Kick_Right",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Punch_Left",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Punch_Right",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Roll",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Run",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Back",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Run_Left",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Right",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Shoot",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Sword_Slash",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Walk",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Wave",
+          "duration_seconds": 1.6667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "alpaca",
+      "name": "Alpaca",
+      "category": "animals",
+      "format": "glb",
+      "path": "alpaca.glb",
+      "file_size_bytes": 1053804,
+      "mesh_count": 1,
+      "node_count": 64,
+      "skin_count": 1,
+      "material_count": 7,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Attack_Headbutt",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "Attack_Kick",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "Eating",
+          "duration_seconds": 7.5
+        },
+        {
+          "name": "Gallop",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Gallop_Jump",
+          "duration_seconds": 1.75
+        },
+        {
+          "name": "Idle_HitReact_Left",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "Idle_HitReact_Right",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Jump_toIdle",
+          "duration_seconds": 1.9167
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.4583
+        },
+        {
+          "name": "Idle_Headlow",
+          "duration_seconds": 4.1667
+        },
+        {
+          "name": "Idle_2",
+          "duration_seconds": 4.1667
+        },
+        {
+          "name": "Idle",
+          "duration_seconds": 4.1667
+        },
+        {
+          "name": "AnimalArmature|Attack_Headbutt",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "AnimalArmature|Attack_Kick",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "AnimalArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "AnimalArmature|Eating",
+          "duration_seconds": 7.5
+        },
+        {
+          "name": "AnimalArmature|Gallop",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "AnimalArmature|Gallop_Jump",
+          "duration_seconds": 1.75
+        },
+        {
+          "name": "AnimalArmature|Idle",
+          "duration_seconds": 4.1667
+        },
+        {
+          "name": "AnimalArmature|Idle_2",
+          "duration_seconds": 4.1667
+        },
+        {
+          "name": "AnimalArmature|Idle_Headlow",
+          "duration_seconds": 4.1667
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Left",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Right",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "AnimalArmature|Jump_toIdle",
+          "duration_seconds": 1.9167
+        },
+        {
+          "name": "AnimalArmature|Walk",
+          "duration_seconds": 1.4583
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "astronaut",
+      "name": "Astronaut",
+      "category": "characters",
+      "format": "glb",
+      "path": "astronaut.glb",
+      "file_size_bytes": 1944976,
+      "mesh_count": 4,
+      "node_count": 85,
+      "skin_count": 4,
+      "material_count": 5,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "CharacterArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Gun_Shoot",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "CharacterArmature|HitRecieve",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|HitRecieve_2",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|Idle",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Pointing",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Shoot",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Neutral",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Sword",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Interact",
+          "duration_seconds": 1.25
+        },
+        {
+          "name": "CharacterArmature|Kick_Left",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Kick_Right",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Punch_Left",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Punch_Right",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Roll",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Run",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Back",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Run_Left",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Right",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Shoot",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Sword_Slash",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Walk",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Wave",
+          "duration_seconds": 1.6667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "beach_character",
+      "name": "Beach Character",
+      "category": "characters",
+      "format": "glb",
+      "path": "beach_character.glb",
+      "file_size_bytes": 1505104,
+      "mesh_count": 4,
+      "node_count": 85,
+      "skin_count": 4,
+      "material_count": 8,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "CharacterArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Gun_Shoot",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "CharacterArmature|HitRecieve",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|HitRecieve_2",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|Idle",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Pointing",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Shoot",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Neutral",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Sword",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Interact",
+          "duration_seconds": 1.25
+        },
+        {
+          "name": "CharacterArmature|Kick_Left",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Kick_Right",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Punch_Left",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Punch_Right",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Roll",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Run",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Back",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Run_Left",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Right",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Shoot",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Sword_Slash",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Walk",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Wave",
+          "duration_seconds": 1.6667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "bull",
+      "name": "Bull",
+      "category": "animals",
+      "format": "glb",
+      "path": "bull.glb",
+      "file_size_bytes": 1038360,
+      "mesh_count": 1,
+      "node_count": 59,
+      "skin_count": 1,
+      "material_count": 7,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Attack_Headbutt",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "Attack_Kick",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "Death",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "Eating",
+          "duration_seconds": 6.0
+        },
+        {
+          "name": "Gallop",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "Gallop_Jump",
+          "duration_seconds": 2.0417
+        },
+        {
+          "name": "Idle_HitReact_Left",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Idle_HitReact_Right",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Jump_toIdle",
+          "duration_seconds": 1.7083
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.1667
+        },
+        {
+          "name": "Idle_Headlow",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Attack_Headbutt",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "AnimalArmature|Attack_Kick",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "AnimalArmature|Death",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "AnimalArmature|Eating",
+          "duration_seconds": 6.0
+        },
+        {
+          "name": "AnimalArmature|Gallop",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "AnimalArmature|Gallop_Jump",
+          "duration_seconds": 1.4583
+        },
+        {
+          "name": "AnimalArmature|Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_Headlow",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Left",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "AnimalArmature|Jump_toIdle",
+          "duration_seconds": 1.7083
+        },
+        {
+          "name": "AnimalArmature|Walk",
+          "duration_seconds": 1.1667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "bush",
+      "name": "Bush",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "bush.glb",
+      "file_size_bytes": 164712,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "business_man",
+      "name": "Business Man",
+      "category": "characters",
+      "format": "glb",
+      "path": "business_man.glb",
+      "file_size_bytes": 1529248,
+      "mesh_count": 4,
+      "node_count": 85,
+      "skin_count": 4,
+      "material_count": 8,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "CharacterArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Gun_Shoot",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "CharacterArmature|HitRecieve",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|HitRecieve_2",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|Idle",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Pointing",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Shoot",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Neutral",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Sword",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Interact",
+          "duration_seconds": 1.25
+        },
+        {
+          "name": "CharacterArmature|Kick_Left",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Kick_Right",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Punch_Left",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Punch_Right",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Roll",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Run",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Back",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Run_Left",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Right",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Shoot",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Sword_Slash",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Walk",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Wave",
+          "duration_seconds": 1.6667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "casual_character",
+      "name": "Casual Character",
+      "category": "characters",
+      "format": "glb",
+      "path": "casual_character.glb",
+      "file_size_bytes": 1430660,
+      "mesh_count": 4,
+      "node_count": 85,
+      "skin_count": 4,
+      "material_count": 9,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "CharacterArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Gun_Shoot",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "CharacterArmature|HitRecieve",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|HitRecieve_2",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|Idle",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Pointing",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Shoot",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Neutral",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Sword",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Interact",
+          "duration_seconds": 1.25
+        },
+        {
+          "name": "CharacterArmature|Kick_Left",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Kick_Right",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Punch_Left",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Punch_Right",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Roll",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Run",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Back",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Run_Left",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Right",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Shoot",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Sword_Slash",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Walk",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Wave",
+          "duration_seconds": 1.6667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "clover",
+      "name": "Clover",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "clover.glb",
+      "file_size_bytes": 703820,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "clover_2",
+      "name": "Clover 2",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "clover_2.glb",
+      "file_size_bytes": 694432,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "cow",
+      "name": "Cow",
+      "category": "animals",
+      "format": "glb",
+      "path": "cow.glb",
+      "file_size_bytes": 1028584,
+      "mesh_count": 1,
+      "node_count": 59,
+      "skin_count": 1,
+      "material_count": 7,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Attack_Headbutt",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "Attack_Kick",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "Death",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "Eating",
+          "duration_seconds": 6.0
+        },
+        {
+          "name": "Gallop",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "Gallop_Jump",
+          "duration_seconds": 2.0417
+        },
+        {
+          "name": "Idle_HitReact_Left",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Idle_HitReact_Right",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Jump_toIdle",
+          "duration_seconds": 1.7083
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.1667
+        },
+        {
+          "name": "Idle_Headlow",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Attack_Headbutt",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "AnimalArmature|Attack_Kick",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "AnimalArmature|Death",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "AnimalArmature|Eating",
+          "duration_seconds": 6.0
+        },
+        {
+          "name": "AnimalArmature|Gallop",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "AnimalArmature|Gallop_Jump",
+          "duration_seconds": 1.4583
+        },
+        {
+          "name": "AnimalArmature|Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_Headlow",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Left",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "AnimalArmature|Jump_toIdle",
+          "duration_seconds": 1.7083
+        },
+        {
+          "name": "AnimalArmature|Walk",
+          "duration_seconds": 1.1667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "dead_tree",
+      "name": "Dead Tree",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "dead_tree.glb",
+      "file_size_bytes": 2597644,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 2,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "dead_tree_2",
+      "name": "Dead Tree 2",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "dead_tree_2.glb",
+      "file_size_bytes": 2623500,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 2,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "dead_tree_3",
+      "name": "Dead Tree 3",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "dead_tree_3.glb",
+      "file_size_bytes": 2607636,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 2,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "dead_tree_4",
+      "name": "Dead Tree 4",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "dead_tree_4.glb",
+      "file_size_bytes": 2600420,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 2,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "dead_tree_5",
+      "name": "Dead Tree 5",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "dead_tree_5.glb",
+      "file_size_bytes": 2604428,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 2,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "deer",
+      "name": "Deer",
+      "category": "animals",
+      "format": "glb",
+      "path": "deer.glb",
+      "file_size_bytes": 1007564,
+      "mesh_count": 1,
+      "node_count": 64,
+      "skin_count": 1,
+      "material_count": 7,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Attack_Headbutt",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "Attack_Kick",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "Death",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "Eating",
+          "duration_seconds": 6.0
+        },
+        {
+          "name": "Gallop",
+          "duration_seconds": 0.5
+        },
+        {
+          "name": "Gallop_Jump",
+          "duration_seconds": 1.375
+        },
+        {
+          "name": "Idle_HitReact_Left",
+          "duration_seconds": 0.4583
+        },
+        {
+          "name": "Idle_HitReact_Right",
+          "duration_seconds": 0.5
+        },
+        {
+          "name": "Jump_toIdle",
+          "duration_seconds": 1.5
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.1667
+        },
+        {
+          "name": "Idle_Headlow",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Attack_Headbutt",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "AnimalArmature|Attack_Kick",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "AnimalArmature|Death",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "AnimalArmature|Eating",
+          "duration_seconds": 6.0
+        },
+        {
+          "name": "AnimalArmature|Gallop",
+          "duration_seconds": 0.5
+        },
+        {
+          "name": "AnimalArmature|Gallop_Jump",
+          "duration_seconds": 1.375
+        },
+        {
+          "name": "AnimalArmature|Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_Headlow",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Left",
+          "duration_seconds": 0.4583
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Right",
+          "duration_seconds": 0.5
+        },
+        {
+          "name": "AnimalArmature|Jump_toIdle",
+          "duration_seconds": 1.5
+        },
+        {
+          "name": "AnimalArmature|Walk",
+          "duration_seconds": 1.1667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "donkey",
+      "name": "Donkey",
+      "category": "animals",
+      "format": "glb",
+      "path": "donkey.glb",
+      "file_size_bytes": 1093824,
+      "mesh_count": 1,
+      "node_count": 68,
+      "skin_count": 1,
+      "material_count": 8,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Attack_Headbutt",
+          "duration_seconds": 1.5833
+        },
+        {
+          "name": "Attack_Kick",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "Death",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "Eating",
+          "duration_seconds": 6.0
+        },
+        {
+          "name": "Gallop",
+          "duration_seconds": 0.5
+        },
+        {
+          "name": "Gallop_Jump",
+          "duration_seconds": 1.375
+        },
+        {
+          "name": "Idle_HitReact_Left",
+          "duration_seconds": 0.4583
+        },
+        {
+          "name": "Idle_HitReact_Right",
+          "duration_seconds": 0.5
+        },
+        {
+          "name": "Jump_toIdle",
+          "duration_seconds": 1.5
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.1667
+        },
+        {
+          "name": "Idle_Headlow",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Attack_Headbutt",
+          "duration_seconds": 1.5833
+        },
+        {
+          "name": "AnimalArmature|Attack_Kick",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "AnimalArmature|Death",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "AnimalArmature|Eating",
+          "duration_seconds": 6.0
+        },
+        {
+          "name": "AnimalArmature|Gallop",
+          "duration_seconds": 0.5
+        },
+        {
+          "name": "AnimalArmature|Gallop_Jump",
+          "duration_seconds": 1.375
+        },
+        {
+          "name": "AnimalArmature|Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_Headlow",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Left",
+          "duration_seconds": 0.4583
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Right",
+          "duration_seconds": 0.5
+        },
+        {
+          "name": "AnimalArmature|Jump_toIdle",
+          "duration_seconds": 1.5
+        },
+        {
+          "name": "AnimalArmature|Walk",
+          "duration_seconds": 1.1667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "farmer",
+      "name": "Farmer",
+      "category": "characters",
+      "format": "glb",
+      "path": "farmer.glb",
+      "file_size_bytes": 1370524,
+      "mesh_count": 4,
+      "node_count": 85,
+      "skin_count": 4,
+      "material_count": 8,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "CharacterArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Gun_Shoot",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "CharacterArmature|HitRecieve",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|HitRecieve_2",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|Idle",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Pointing",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Shoot",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Neutral",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Sword",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Interact",
+          "duration_seconds": 1.25
+        },
+        {
+          "name": "CharacterArmature|Kick_Left",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Kick_Right",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Punch_Left",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Punch_Right",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Roll",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Run",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Back",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Run_Left",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Right",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Shoot",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Sword_Slash",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Walk",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Wave",
+          "duration_seconds": 1.6667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "fern",
+      "name": "Fern",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "fern.glb",
+      "file_size_bytes": 692724,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "flower_group",
+      "name": "Flower Group",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "flower_group.glb",
+      "file_size_bytes": 1282616,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 2,
+      "embedded_image_count": 2,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "flower_group_2",
+      "name": "Flower Group 2",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "flower_group_2.glb",
+      "file_size_bytes": 1242384,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 2,
+      "embedded_image_count": 2,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "flower_petal",
+      "name": "Flower Petal",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "flower_petal.glb",
+      "file_size_bytes": 531608,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "flower_petal_2",
+      "name": "Flower Petal 2",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "flower_petal_2.glb",
+      "file_size_bytes": 531684,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "flower_petal_3",
+      "name": "Flower Petal 3",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "flower_petal_3.glb",
+      "file_size_bytes": 532064,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "flower_petal_4",
+      "name": "Flower Petal 4",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "flower_petal_4.glb",
+      "file_size_bytes": 531684,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "flower_petal_5",
+      "name": "Flower Petal 5",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "flower_petal_5.glb",
+      "file_size_bytes": 531668,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "flower_single",
+      "name": "Flower Single",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "flower_single.glb",
+      "file_size_bytes": 1237772,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 2,
+      "embedded_image_count": 2,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "flower_single_2",
+      "name": "Flower Single 2",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "flower_single_2.glb",
+      "file_size_bytes": 1222572,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 2,
+      "embedded_image_count": 2,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "fox",
+      "name": "Fox",
+      "category": "animals",
+      "format": "glb",
+      "path": "fox.glb",
+      "file_size_bytes": 960228,
+      "mesh_count": 1,
+      "node_count": 70,
+      "skin_count": 1,
+      "material_count": 5,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Attack",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "Eating",
+          "duration_seconds": 2.5
+        },
+        {
+          "name": "Gallop",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "Gallop_Jump",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "Idle_HitReact_Left",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Idle_HitReact_Right",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Jump_ToIdle",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "Idle_2_HeadLow",
+          "duration_seconds": 4.0
+        },
+        {
+          "name": "Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Attack",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "AnimalArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "AnimalArmature|Eating",
+          "duration_seconds": 2.5
+        },
+        {
+          "name": "AnimalArmature|Gallop",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "AnimalArmature|Gallop_Jump",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "AnimalArmature|Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_2_HeadLow",
+          "duration_seconds": 4.0
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Left",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Right",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "AnimalArmature|Jump_ToIdle",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "AnimalArmature|Walk",
+          "duration_seconds": 1.0417
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "grass",
+      "name": "Grass",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "grass.glb",
+      "file_size_bytes": 79796,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "grass_wispy",
+      "name": "Grass Wispy",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "grass_wispy.glb",
+      "file_size_bytes": 97188,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "hoodie_character",
+      "name": "Hoodie Character",
+      "category": "characters",
+      "format": "glb",
+      "path": "hoodie_character.glb",
+      "file_size_bytes": 1456760,
+      "mesh_count": 4,
+      "node_count": 85,
+      "skin_count": 4,
+      "material_count": 7,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "CharacterArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Gun_Shoot",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "CharacterArmature|HitRecieve",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|HitRecieve_2",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|Idle",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Pointing",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Shoot",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Neutral",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Sword",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Interact",
+          "duration_seconds": 1.25
+        },
+        {
+          "name": "CharacterArmature|Kick_Left",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Kick_Right",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Punch_Left",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Punch_Right",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Roll",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Run",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Back",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Run_Left",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Right",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Shoot",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Sword_Slash",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Walk",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Wave",
+          "duration_seconds": 1.6667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "horse",
+      "name": "Horse",
+      "category": "animals",
+      "format": "glb",
+      "path": "horse.glb",
+      "file_size_bytes": 1108124,
+      "mesh_count": 1,
+      "node_count": 68,
+      "skin_count": 1,
+      "material_count": 8,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Attack_Headbutt",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "Attack_Kick",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "Death",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "Eating",
+          "duration_seconds": 6.0
+        },
+        {
+          "name": "Gallop_Jump",
+          "duration_seconds": 1.4583
+        },
+        {
+          "name": "Gallop",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "Idle_HitReact_Left",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Idle_HitReact_Right",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Jump_toIdle",
+          "duration_seconds": 1.7083
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.1667
+        },
+        {
+          "name": "Idle_Headlow",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Attack_Headbutt",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "AnimalArmature|Attack_Kick",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "AnimalArmature|Death",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "AnimalArmature|Eating",
+          "duration_seconds": 6.0
+        },
+        {
+          "name": "AnimalArmature|Gallop",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "AnimalArmature|Gallop_Jump",
+          "duration_seconds": 1.4583
+        },
+        {
+          "name": "AnimalArmature|Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_Headlow",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Left",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Right",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "AnimalArmature|Jump_toIdle",
+          "duration_seconds": 1.7083
+        },
+        {
+          "name": "AnimalArmature|Walk",
+          "duration_seconds": 1.1667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "husky",
+      "name": "Husky",
+      "category": "animals",
+      "format": "glb",
+      "path": "husky.glb",
+      "file_size_bytes": 927536,
+      "mesh_count": 1,
+      "node_count": 68,
+      "skin_count": 1,
+      "material_count": 5,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Attack",
+          "duration_seconds": 1.1667
+        },
+        {
+          "name": "Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "Eating",
+          "duration_seconds": 2.6667
+        },
+        {
+          "name": "Gallop",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "Gallop_Jump",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "Idle_HitReact_Left",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Idle_HitReact_Right",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Jump_ToIdle",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle_2_HeadLow",
+          "duration_seconds": 4.0
+        },
+        {
+          "name": "Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Attack",
+          "duration_seconds": 1.1667
+        },
+        {
+          "name": "AnimalArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "AnimalArmature|Eating",
+          "duration_seconds": 2.6667
+        },
+        {
+          "name": "AnimalArmature|Gallop",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "AnimalArmature|Gallop_Jump",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "AnimalArmature|Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_2_HeadLow",
+          "duration_seconds": 4.0
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Left",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Right",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "AnimalArmature|Jump_ToIdle",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "AnimalArmature|Walk",
+          "duration_seconds": 1.0417
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "king",
+      "name": "King",
+      "category": "characters",
+      "format": "glb",
+      "path": "king.glb",
+      "file_size_bytes": 2004432,
+      "mesh_count": 4,
+      "node_count": 85,
+      "skin_count": 4,
+      "material_count": 9,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "CharacterArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Gun_Shoot",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "CharacterArmature|HitRecieve",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|HitRecieve_2",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|Idle",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Pointing",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Shoot",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Neutral",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Sword",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Interact",
+          "duration_seconds": 1.25
+        },
+        {
+          "name": "CharacterArmature|Kick_Left",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Kick_Right",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Punch_Left",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Punch_Right",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Roll",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Run",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Back",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Run_Left",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Right",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Shoot",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Sword_Slash",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Walk",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Wave",
+          "duration_seconds": 1.6667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "mushroom",
+      "name": "Mushroom",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "mushroom.glb",
+      "file_size_bytes": 1208932,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "mushroom_laetiporus",
+      "name": "Mushroom Laetiporus",
+      "category": "vegetation",
+      "format": "glb",
+      "path": "mushroom_laetiporus.glb",
+      "file_size_bytes": 1262996,
+      "mesh_count": 1,
+      "node_count": 2,
+      "skin_count": 0,
+      "material_count": 1,
+      "embedded_image_count": 1,
+      "rigged": false,
+      "animations": [],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "punk",
+      "name": "Punk",
+      "category": "characters",
+      "format": "glb",
+      "path": "punk.glb",
+      "file_size_bytes": 1374172,
+      "mesh_count": 4,
+      "node_count": 85,
+      "skin_count": 4,
+      "material_count": 9,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "CharacterArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Gun_Shoot",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "CharacterArmature|HitRecieve",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|HitRecieve_2",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|Idle",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Pointing",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Shoot",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Neutral",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Sword",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Interact",
+          "duration_seconds": 1.25
+        },
+        {
+          "name": "CharacterArmature|Kick_Left",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Kick_Right",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Punch_Left",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Punch_Right",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Roll",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Run",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Back",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Run_Left",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Right",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Shoot",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Sword_Slash",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Walk",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Wave",
+          "duration_seconds": 1.6667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "shiba_inu",
+      "name": "Shiba Inu",
+      "category": "animals",
+      "format": "glb",
+      "path": "shiba_inu.glb",
+      "file_size_bytes": 851196,
+      "mesh_count": 1,
+      "node_count": 65,
+      "skin_count": 1,
+      "material_count": 6,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Attack",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "Eating",
+          "duration_seconds": 2.5
+        },
+        {
+          "name": "Gallop",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "Gallop_Jump",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "Idle_HitReact_Left",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Idle_HitReact_Right",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Jump_ToIdle",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "Idle_2_HeadLow",
+          "duration_seconds": 4.0
+        },
+        {
+          "name": "Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Attack",
+          "duration_seconds": 1.1667
+        },
+        {
+          "name": "AnimalArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "AnimalArmature|Eating",
+          "duration_seconds": 2.6667
+        },
+        {
+          "name": "AnimalArmature|Gallop",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "AnimalArmature|Gallop_Jump",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "AnimalArmature|Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_2_HeadLow",
+          "duration_seconds": 4.0
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Left",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Right",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "AnimalArmature|Jump_ToIdle",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "AnimalArmature|Walk",
+          "duration_seconds": 1.0417
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "stag",
+      "name": "Stag",
+      "category": "animals",
+      "format": "glb",
+      "path": "stag.glb",
+      "file_size_bytes": 1044172,
+      "mesh_count": 2,
+      "node_count": 56,
+      "skin_count": 1,
+      "material_count": 6,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Attack_Headbutt",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "Attack_Kick",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "Death",
+          "duration_seconds": 1.0833
+        },
+        {
+          "name": "Eating",
+          "duration_seconds": 12.0833
+        },
+        {
+          "name": "Gallop",
+          "duration_seconds": 0.5
+        },
+        {
+          "name": "Gallop_Jump",
+          "duration_seconds": 1.375
+        },
+        {
+          "name": "Idle_HitReact_Left",
+          "duration_seconds": 0.4583
+        },
+        {
+          "name": "Idle_HitReact_Right",
+          "duration_seconds": 0.5
+        },
+        {
+          "name": "Jump_toIdle",
+          "duration_seconds": 1.5
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.1667
+        },
+        {
+          "name": "Idle_Headlow",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Attack_Headbutt",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "AnimalArmature|Attack_Kick",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "AnimalArmature|Death",
+          "duration_seconds": 1.0833
+        },
+        {
+          "name": "AnimalArmature|Eating",
+          "duration_seconds": 12.0833
+        },
+        {
+          "name": "AnimalArmature|Gallop",
+          "duration_seconds": 0.5
+        },
+        {
+          "name": "AnimalArmature|Gallop_Jump",
+          "duration_seconds": 1.375
+        },
+        {
+          "name": "AnimalArmature|Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_Headlow",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Left",
+          "duration_seconds": 0.4583
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Right",
+          "duration_seconds": 0.5
+        },
+        {
+          "name": "AnimalArmature|Jump_toIdle",
+          "duration_seconds": 1.5
+        },
+        {
+          "name": "AnimalArmature|Walk",
+          "duration_seconds": 1.1667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "swat",
+      "name": "Swat",
+      "category": "characters",
+      "format": "glb",
+      "path": "swat.glb",
+      "file_size_bytes": 1560900,
+      "mesh_count": 4,
+      "node_count": 85,
+      "skin_count": 4,
+      "material_count": 4,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "CharacterArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Gun_Shoot",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "CharacterArmature|HitRecieve",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|HitRecieve_2",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|Idle",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Pointing",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Shoot",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Neutral",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Sword",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Interact",
+          "duration_seconds": 1.25
+        },
+        {
+          "name": "CharacterArmature|Kick_Left",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Kick_Right",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Punch_Left",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Punch_Right",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Roll",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Run",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Back",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Run_Left",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Right",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Shoot",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Sword_Slash",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Walk",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Wave",
+          "duration_seconds": 1.6667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "white_horse",
+      "name": "White Horse",
+      "category": "animals",
+      "format": "glb",
+      "path": "white_horse.glb",
+      "file_size_bytes": 1109444,
+      "mesh_count": 1,
+      "node_count": 68,
+      "skin_count": 1,
+      "material_count": 7,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Attack_Headbutt",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "Attack_Kick",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "Death",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "Eating",
+          "duration_seconds": 6.0
+        },
+        {
+          "name": "Gallop_Jump",
+          "duration_seconds": 1.4583
+        },
+        {
+          "name": "Gallop",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "Idle_HitReact_Left",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Idle_HitReact_Right",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Jump_toIdle",
+          "duration_seconds": 1.7083
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.1667
+        },
+        {
+          "name": "Idle_Headlow",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Attack_Headbutt",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "AnimalArmature|Attack_Kick",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "AnimalArmature|Death",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "AnimalArmature|Eating",
+          "duration_seconds": 6.0
+        },
+        {
+          "name": "AnimalArmature|Gallop",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "AnimalArmature|Gallop_Jump",
+          "duration_seconds": 1.4583
+        },
+        {
+          "name": "AnimalArmature|Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_Headlow",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Left",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Right",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "AnimalArmature|Jump_toIdle",
+          "duration_seconds": 1.7083
+        },
+        {
+          "name": "AnimalArmature|Walk",
+          "duration_seconds": 1.1667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "wolf",
+      "name": "Wolf",
+      "category": "animals",
+      "format": "glb",
+      "path": "wolf.glb",
+      "file_size_bytes": 986712,
+      "mesh_count": 1,
+      "node_count": 70,
+      "skin_count": 1,
+      "material_count": 4,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "Attack",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "Eating",
+          "duration_seconds": 2.5
+        },
+        {
+          "name": "Gallop",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "Gallop_Jump",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "Idle_HitReact_Left",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Idle_HitReact_Right",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "Jump_ToIdle",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "Idle_2_HeadLow",
+          "duration_seconds": 4.0
+        },
+        {
+          "name": "Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Attack",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "AnimalArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "AnimalArmature|Eating",
+          "duration_seconds": 2.5
+        },
+        {
+          "name": "AnimalArmature|Gallop",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "AnimalArmature|Gallop_Jump",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "AnimalArmature|Idle",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_2",
+          "duration_seconds": 3.3333
+        },
+        {
+          "name": "AnimalArmature|Idle_2_HeadLow",
+          "duration_seconds": 4.0
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Left",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "AnimalArmature|Idle_HitReact_Right",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "AnimalArmature|Jump_ToIdle",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "AnimalArmature|Walk",
+          "duration_seconds": 1.0417
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    },
+    {
+      "id": "worker",
+      "name": "Worker",
+      "category": "characters",
+      "format": "glb",
+      "path": "worker.glb",
+      "file_size_bytes": 1344928,
+      "mesh_count": 4,
+      "node_count": 85,
+      "skin_count": 4,
+      "material_count": 11,
+      "embedded_image_count": 0,
+      "rigged": true,
+      "animations": [
+        {
+          "name": "CharacterArmature|Death",
+          "duration_seconds": 1.0417
+        },
+        {
+          "name": "CharacterArmature|Gun_Shoot",
+          "duration_seconds": 0.5833
+        },
+        {
+          "name": "CharacterArmature|HitRecieve",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|HitRecieve_2",
+          "duration_seconds": 0.5417
+        },
+        {
+          "name": "CharacterArmature|Idle",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Pointing",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Gun_Shoot",
+          "duration_seconds": 0.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Neutral",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Idle_Sword",
+          "duration_seconds": 1.6667
+        },
+        {
+          "name": "CharacterArmature|Interact",
+          "duration_seconds": 1.25
+        },
+        {
+          "name": "CharacterArmature|Kick_Left",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Kick_Right",
+          "duration_seconds": 0.9167
+        },
+        {
+          "name": "CharacterArmature|Punch_Left",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Punch_Right",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Roll",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Run",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Back",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Run_Left",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Right",
+          "duration_seconds": 0.7917
+        },
+        {
+          "name": "CharacterArmature|Run_Shoot",
+          "duration_seconds": 0.8333
+        },
+        {
+          "name": "CharacterArmature|Sword_Slash",
+          "duration_seconds": 1.0
+        },
+        {
+          "name": "CharacterArmature|Walk",
+          "duration_seconds": 1.3333
+        },
+        {
+          "name": "CharacterArmature|Wave",
+          "duration_seconds": 1.6667
+        }
+      ],
+      "metadata_source": "Inspected from GLB JSON chunk in supplied model-main.zip"
+    }
+  ]
+}
